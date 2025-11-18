@@ -102,10 +102,6 @@ python train_with_args.py --symbols BTCUSDT ETHUSDT --timeframes 1h --force
 - Q: 如何添加新的币种或时间帧？
 	- A: 更新配置 `config/settings.py` 中的 symbol 与 timeframe 列表，并在 `features/` 与 `models/` 中确保对应处理支持。
 
-后续建议
-
-- 将训练脚本集中到 `scripts/` 下，并加上 README 或注释说明每个脚本的用途与参数。
-- 添加 CI（如 GitHub Actions）做基础单元测试与代码风格检查。
 
 联系方式与贡献
 
