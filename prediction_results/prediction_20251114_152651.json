@@ -1,0 +1,555 @@
+{
+  "all_predictions": [
+    "PredictionResult(symbol='BTCUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.5799393352356855), support=np.float64(95933.75), resistance=np.float64(99866.02), current_price=np.float64(97573.65), price_change_1h=np.float64(0.6025721209016766), price_change_24h=np.float64(-6.108782335062395), is_confident=np.False_)",
+    "PredictionResult(symbol='BTCUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.6894062116762096), support=np.float64(95933.75), resistance=np.float64(100501.31), current_price=np.float64(97579.79), price_change_1h=np.float64(0.32054735370316406), price_change_24h=np.float64(-5.64974378986786), is_confident=np.True_)",
+    "PredictionResult(symbol='BTCUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.5818431867146875), support=np.float64(95933.75), resistance=np.float64(103483.83), current_price=np.float64(97579.8), price_change_1h=np.float64(-1.573118573063501), price_change_24h=np.float64(-8.342597249990485), is_confident=np.False_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.6323838290824101), support=np.float64(3104.66), resistance=np.float64(3251.88), current_price=np.float64(3215.18), price_change_1h=np.float64(1.4770955504074552), price_change_24h=np.float64(-9.43792690655588), is_confident=np.True_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.8076053529382957), support=np.float64(3104.66), resistance=np.float64(3272.3), current_price=np.float64(3214.86), price_change_1h=np.float64(1.3556714356875776), price_change_24h=np.float64(-6.680948151244401), is_confident=np.True_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6271992102218452), support=np.float64(3104.66), resistance=np.float64(3511.31), current_price=np.float64(3215.57), price_change_1h=np.float64(-0.3829079317085461), price_change_24h=np.float64(-10.903579572690068), is_confident=np.True_)",
+    "PredictionResult(symbol='BNBUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.5723808813865824), support=np.float64(900.0), resistance=np.float64(933.41), current_price=np.float64(923.29), price_change_1h=np.float64(1.0230430881677033), price_change_24h=np.float64(-4.648352783228338), is_confident=np.False_)",
+    "PredictionResult(symbol='BNBUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.7104596920906957), support=np.float64(900.0), resistance=np.float64(934.04), current_price=np.float64(923.16), price_change_1h=np.float64(0.8907006480803463), price_change_24h=np.float64(-3.576352621683728), is_confident=np.True_)",
+    "PredictionResult(symbol='BNBUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6007560389838027), support=np.float64(900.0), resistance=np.float64(968.17), current_price=np.float64(923.29), price_change_1h=np.float64(-0.08008397995736168), price_change_24h=np.float64(-8.219845324956763), is_confident=np.True_)",
+    "PredictionResult(symbol='XRPUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.6458973011513583), support=np.float64(2.2454), resistance=np.float64(2.338), current_price=np.float64(2.318), price_change_1h=np.float64(1.0418028856632342), price_change_24h=np.float64(-7.719256339822435), is_confident=np.True_)",
+    "PredictionResult(symbol='XRPUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.740466524827329), support=np.float64(2.2454), resistance=np.float64(2.3463), current_price=np.float64(2.3176), price_change_1h=np.float64(0.7039193534370379), price_change_24h=np.float64(-2.972452482625795), is_confident=np.True_)",
+    "PredictionResult(symbol='XRPUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.5869380734059353), support=np.float64(2.2454), resistance=np.float64(2.5183), current_price=np.float64(2.3166), price_change_1h=np.float64(0.06479201762343124), price_change_24h=np.float64(-6.611303716842687), is_confident=np.False_)",
+    "PredictionResult(symbol='SOLUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.5407216695707766), support=np.float64(138.71), resistance=np.float64(145.68), current_price=np.float64(143.69), price_change_1h=np.float64(1.3757584309298636), price_change_24h=np.float64(-8.413538147746822), is_confident=np.False_)",
+    "PredictionResult(symbol='SOLUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.6805620758402315), support=np.float64(138.71), resistance=np.float64(146.25), current_price=np.float64(143.7), price_change_1h=np.float64(1.0619593501652653), price_change_24h=np.float64(-7.955418908531908), is_confident=np.True_)",
+    "PredictionResult(symbol='SOLUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6650162873138923), support=np.float64(138.71), resistance=np.float64(156.96), current_price=np.float64(143.71), price_change_1h=np.float64(-0.39506515109508816), price_change_24h=np.float64(-14.141474489186276), is_confident=np.True_)"
+  ],
+  "confident_predictions": [
+    "PredictionResult(symbol='BTCUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.6894062116762096), support=np.float64(95933.75), resistance=np.float64(100501.31), current_price=np.float64(97579.79), price_change_1h=np.float64(0.32054735370316406), price_change_24h=np.float64(-5.64974378986786), is_confident=np.True_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.6323838290824101), support=np.float64(3104.66), resistance=np.float64(3251.88), current_price=np.float64(3215.18), price_change_1h=np.float64(1.4770955504074552), price_change_24h=np.float64(-9.43792690655588), is_confident=np.True_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.8076053529382957), support=np.float64(3104.66), resistance=np.float64(3272.3), current_price=np.float64(3214.86), price_change_1h=np.float64(1.3556714356875776), price_change_24h=np.float64(-6.680948151244401), is_confident=np.True_)",
+    "PredictionResult(symbol='ETHUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6271992102218452), support=np.float64(3104.66), resistance=np.float64(3511.31), current_price=np.float64(3215.57), price_change_1h=np.float64(-0.3829079317085461), price_change_24h=np.float64(-10.903579572690068), is_confident=np.True_)",
+    "PredictionResult(symbol='BNBUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.7104596920906957), support=np.float64(900.0), resistance=np.float64(934.04), current_price=np.float64(923.16), price_change_1h=np.float64(0.8907006480803463), price_change_24h=np.float64(-3.576352621683728), is_confident=np.True_)",
+    "PredictionResult(symbol='BNBUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6007560389838027), support=np.float64(900.0), resistance=np.float64(968.17), current_price=np.float64(923.29), price_change_1h=np.float64(-0.08008397995736168), price_change_24h=np.float64(-8.219845324956763), is_confident=np.True_)",
+    "PredictionResult(symbol='XRPUSDT', timeframe='15m', prediction=np.int64(0), confidence=np.float64(0.6458973011513583), support=np.float64(2.2454), resistance=np.float64(2.338), current_price=np.float64(2.318), price_change_1h=np.float64(1.0418028856632342), price_change_24h=np.float64(-7.719256339822435), is_confident=np.True_)",
+    "PredictionResult(symbol='XRPUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.740466524827329), support=np.float64(2.2454), resistance=np.float64(2.3463), current_price=np.float64(2.3176), price_change_1h=np.float64(0.7039193534370379), price_change_24h=np.float64(-2.972452482625795), is_confident=np.True_)",
+    "PredictionResult(symbol='SOLUSDT', timeframe='30m', prediction=np.int64(0), confidence=np.float64(0.6805620758402315), support=np.float64(138.71), resistance=np.float64(146.25), current_price=np.float64(143.7), price_change_1h=np.float64(1.0619593501652653), price_change_24h=np.float64(-7.955418908531908), is_confident=np.True_)",
+    "PredictionResult(symbol='SOLUSDT', timeframe='1h', prediction=np.int64(0), confidence=np.float64(0.6650162873138923), support=np.float64(138.71), resistance=np.float64(156.96), current_price=np.float64(143.71), price_change_1h=np.float64(-0.39506515109508816), price_change_24h=np.float64(-14.141474489186276), is_confident=np.True_)"
+  ],
+  "best_predictions": [
+    "BestPrediction(symbol='ETHUSDT', timeframe='30m', direction='下跌 ↓', confidence=np.float64(0.8076053529382957), current_price=np.float64(3214.86), support=np.float64(3104.66), resistance=np.float64(3272.3), recommendation='强烈卖出信号 (高置信度) - 置信度 80.8%', is_confident=np.True_)",
+    "BestPrediction(symbol='XRPUSDT', timeframe='30m', direction='下跌 ↓', confidence=np.float64(0.740466524827329), current_price=np.float64(2.3176), support=np.float64(2.2454), resistance=np.float64(2.3463), recommendation='中等卖出信号 (高置信度) - 置信度 74.0%', is_confident=np.True_)",
+    "BestPrediction(symbol='BNBUSDT', timeframe='30m', direction='下跌 ↓', confidence=np.float64(0.7104596920906957), current_price=np.float64(923.16), support=np.float64(900.0), resistance=np.float64(934.04), recommendation='中等卖出信号 (高置信度) - 置信度 71.0%', is_confident=np.True_)"
+  ],
+  "model_performance": {
+    "BTCUSDT_15m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:22.427821",
+      "accuracy_history": [
+        0.5497382198952879
+      ],
+      "precision_history": [
+        0.5686216440143141
+      ],
+      "average_confidence": 0.5799393352356855,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.5799393352356855
+      ]
+    },
+    "BTCUSDT_30m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:24.467556",
+      "accuracy_history": [
+        0.44502617801047123
+      ],
+      "precision_history": [
+        0.450204372187012
+      ],
+      "average_confidence": 0.6894062116762096,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6894062116762096
+      ]
+    },
+    "BTCUSDT_1h": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:26.349075",
+      "accuracy_history": [
+        0.5706806282722513
+      ],
+      "precision_history": [
+        0.5706645434731907
+      ],
+      "average_confidence": 0.5818431867146875,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.5818431867146875
+      ]
+    },
+    "ETHUSDT_15m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:28.414372",
+      "accuracy_history": [
+        0.47643979057591623
+      ],
+      "precision_history": [
+        0.4875719677862622
+      ],
+      "average_confidence": 0.6323838290824101,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6323838290824101
+      ]
+    },
+    "ETHUSDT_30m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:30.363038",
+      "accuracy_history": [
+        0.5497382198952879
+      ],
+      "precision_history": [
+        0.5498909828211146
+      ],
+      "average_confidence": 0.8076053529382957,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.8076053529382957
+      ]
+    },
+    "ETHUSDT_1h": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:32.309746",
+      "accuracy_history": [
+        0.518324607329843
+      ],
+      "precision_history": [
+        0.5199433442092217
+      ],
+      "average_confidence": 0.6271992102218452,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6271992102218452
+      ]
+    },
+    "BNBUSDT_15m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:34.434451",
+      "accuracy_history": [
+        0.5235602094240838
+      ],
+      "precision_history": [
+        0.525061426471939
+      ],
+      "average_confidence": 0.5723808813865824,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.5723808813865824
+      ]
+    },
+    "BNBUSDT_30m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:36.913661",
+      "accuracy_history": [
+        0.4816753926701571
+      ],
+      "precision_history": [
+        0.4839868809050972
+      ],
+      "average_confidence": 0.7104596920906957,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.7104596920906957
+      ]
+    },
+    "BNBUSDT_1h": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:38.884766",
+      "accuracy_history": [
+        0.4869109947643979
+      ],
+      "precision_history": [
+        0.48749695772184987
+      ],
+      "average_confidence": 0.6007560389838027,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6007560389838027
+      ]
+    },
+    "XRPUSDT_15m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:41.051509",
+      "accuracy_history": [
+        0.5392670157068062
+      ],
+      "precision_history": [
+        0.5502777225824041
+      ],
+      "average_confidence": 0.6458973011513583,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6458973011513583
+      ]
+    },
+    "XRPUSDT_30m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:43.130298",
+      "accuracy_history": [
+        0.5445026178010471
+      ],
+      "precision_history": [
+        0.5835899804948157
+      ],
+      "average_confidence": 0.740466524827329,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.740466524827329
+      ]
+    },
+    "XRPUSDT_1h": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:45.136298",
+      "accuracy_history": [
+        0.49214659685863876
+      ],
+      "precision_history": [
+        0.49222242519706755
+      ],
+      "average_confidence": 0.5869380734059353,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.5869380734059353
+      ]
+    },
+    "SOLUSDT_15m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:47.254497",
+      "accuracy_history": [
+        0.5130890052356021
+      ],
+      "precision_history": [
+        0.5163367092765131
+      ],
+      "average_confidence": 0.5407216695707766,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.5407216695707766
+      ]
+    },
+    "SOLUSDT_30m": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:49.088667",
+      "accuracy_history": [
+        0.5130890052356021
+      ],
+      "precision_history": [
+        0.5161748818200927
+      ],
+      "average_confidence": 0.6805620758402315,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6805620758402315
+      ]
+    },
+    "SOLUSDT_1h": {
+      "total_predictions": 1,
+      "correct_predictions": 0,
+      "accuracy": 0.0,
+      "last_trained": "2025-11-14 15:26:51.188734",
+      "accuracy_history": [
+        0.4869109947643979
+      ],
+      "precision_history": [
+        0.48794774765434656
+      ],
+      "average_confidence": 0.6650162873138923,
+      "confidence_std": 0.0,
+      "recent_confidence": [
+        0.6650162873138923
+      ]
+    }
+  },
+  "health_report": {
+    "timestamp": "2025-11-14T15:26:51.304852",
+    "total_models": 15,
+    "model_details": {
+      "BTCUSDT_15m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:22.427821",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "BTCUSDT_30m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:24.467556",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "BTCUSDT_1h": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:26.349075",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "ETHUSDT_15m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:28.414372",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "ETHUSDT_30m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:30.363038",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "ETHUSDT_1h": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:32.309746",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "BNBUSDT_15m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:34.434451",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "BNBUSDT_30m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:36.913661",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "BNBUSDT_1h": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:38.884766",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "XRPUSDT_15m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:41.051509",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "XRPUSDT_30m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:43.130298",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "XRPUSDT_1h": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:45.136298",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "SOLUSDT_15m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:47.254497",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "SOLUSDT_30m": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:49.088667",
+        "issues": [
+          "准确率低于50%"
+        ]
+      },
+      "SOLUSDT_1h": {
+        "health_status": "需关注",
+        "accuracy": 0,
+        "total_predictions": 1,
+        "last_trained": "2025-11-14T15:26:51.188734",
+        "issues": [
+          "准确率低于50%"
+        ]
+      }
+    },
+    "overall_health": "需关注",
+    "issues": [
+      "BTCUSDT_15m: 准确率低于50%",
+      "BTCUSDT_30m: 准确率低于50%",
+      "BTCUSDT_1h: 准确率低于50%",
+      "ETHUSDT_15m: 准确率低于50%",
+      "ETHUSDT_30m: 准确率低于50%",
+      "ETHUSDT_1h: 准确率低于50%",
+      "BNBUSDT_15m: 准确率低于50%",
+      "BNBUSDT_30m: 准确率低于50%",
+      "BNBUSDT_1h: 准确率低于50%",
+      "XRPUSDT_15m: 准确率低于50%",
+      "XRPUSDT_30m: 准确率低于50%",
+      "XRPUSDT_1h: 准确率低于50%",
+      "SOLUSDT_15m: 准确率低于50%",
+      "SOLUSDT_30m: 准确率低于50%",
+      "SOLUSDT_1h: 准确率低于50%"
+    ]
+  },
+  "feature_analysis": {
+    "BTCUSDT_15m": {
+      "top_features": [
+        [
+          "OBV",
+          0.08634400846196137
+        ],
+        [
+          "ADX",
+          0.06969067227259053
+        ],
+        [
+          "volume_change",
+          0.06756255539032521
+        ],
+        [
+          "RSI",
+          0.06740685620442875
+        ],
+        [
+          "price_change",
+          0.065467731151438
+        ],
+        [
+          "volume",
+          0.06432114021991947
+        ],
+        [
+          "DMI_plus",
+          0.06411468590765185
+        ],
+        [
+          "MACD_hist",
+          0.06352727798492737
+        ],
+        [
+          "DMI_minus",
+          0.06319257365317867
+        ],
+        [
+          "MA_20",
+          0.058726730194677126
+        ]
+      ],
+      "feature_count": 16,
+      "importance_summary": {
+        "max_importance": 0.08634400846196137,
+        "min_importance": 0.05020398757615845,
+        "avg_importance": 0.06249999999999999
+      }
+    },
+    "ETHUSDT_15m": {
+      "top_features": [
+        [
+          "OBV",
+          0.0787571260421596
+        ],
+        [
+          "volume_change",
+          0.07710409842577425
+        ],
+        [
+          "ADX",
+          0.07405443804994614
+        ],
+        [
+          "DMI_plus",
+          0.07386459850735619
+        ],
+        [
+          "RSI",
+          0.07208623193337883
+        ],
+        [
+          "DMI_minus",
+          0.06776716032050263
+        ],
+        [
+          "volume",
+          0.06754009799381155
+        ],
+        [
+          "price_change",
+          0.06341084805281043
+        ],
+        [
+          "ATR",
+          0.06105712961834169
+        ],
+        [
+          "MACD_signal",
+          0.056072386117264
+        ]
+      ],
+      "feature_count": 16,
+      "importance_summary": {
+        "max_importance": 0.0787571260421596,
+        "min_importance": 0.04776480857264498,
+        "avg_importance": 0.0625
+      }
+    }
+  },
+  "timestamp": "2025-11-14 15:26:51.305214"
+}
